@@ -1,0 +1,21 @@
+# Runtime cache and generated reports
+.duplicate_file_sniffer_cache.sqlite3
+.duplicate_file_sniffer_cache.sqlite3-wal
+.duplicate_file_sniffer_cache.sqlite3-shm
+reports/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

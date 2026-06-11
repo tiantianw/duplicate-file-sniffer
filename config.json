@@ -1,0 +1,20 @@
+{
+  "scan_roots": [
+    "D:\\",
+    "E:\\",
+    "F:\\"
+  ],
+  "exclude_dirs": [
+    "$RECYCLE.BIN",
+    "System Volume Information",
+    "WindowsApps"
+  ],
+  "min_file_size_bytes": 1,
+  "hash_algorithm": "md5",
+  "use_quick_fingerprint": true,
+  "quick_fingerprint_bytes": 1048576,
+  "read_chunk_bytes": 8388608,
+  "output_dir": "reports",
+  "cache_path": ".duplicate_file_sniffer_cache.sqlite3",
+  "progress_interval": 1000
+}
